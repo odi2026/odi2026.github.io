@@ -6,12 +6,13 @@ placeholder: "Panelists will be announced soon."
 # Use role to identify the moderator and panelists.
 # The placeholder is automatically hidden once panelists are added.
 panelists:
-  - name: "Yi Ma"
+  - name: "Shiwei Liu"
     role: "Moderator"
-    affiliation: "The University of Hong Kong & UC Berkeley"
-    photo: "assets/speakers/yi_ma.jpg"
+    affiliation: "ELLIS Institute Tübingen, MPI for Intelligent Systems, and Tübingen AI Center"
+    url: "https://shiweiliuiiiiiii.github.io/"
+    photo: "assets/organizers/shiwei_liu.jpeg"
     bio: |
-      Yi Ma is a Professor at the University of Hong Kong and UC Berkeley. His research spans computer vision, high-dimensional data analysis, and deep learning theory. He is known for foundational contributions to 3D reconstruction, robust PCA, and sparse representation. He recently leads efforts on learning compact and structured representations for efficient and interpretable AI systems.
+      Shiwei Liu is a principal investigator at the ELLIS Institute Tübingen and a group leader at the Max Planck Institute for Intelligent Systems. His research focuses on efficient training and inference for foundation models.
 
   - name: "Asher Labovich"
     role: "Panelist"
