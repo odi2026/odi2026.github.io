@@ -6,7 +6,8 @@
 
 The current `index.html` loads the Markdown content in the browser. Serve this
 directory with `python3 -m http.server 8766 --bind 127.0.0.1`, then open
-`http://127.0.0.1:8766/`. The poster information is at `/#posters`.
+`http://127.0.0.1:8766/`. The poster programme and presenter instructions are on
+the separate [Posters page](posters.html).
 
 `acknowledgments.html` is a separate, static page linked from the homepage
 navigation and footer. Its three name lists can be edited directly in that file.
@@ -21,14 +22,15 @@ layout.
 
 ## Editing content
 
-All editable content lives in the `content/` folder. Each file is a Markdown file with a YAML frontmatter block (between the `---` lines) and, for prose sections, a Markdown body below.
+The `content/` folder holds the Markdown files with YAML frontmatter (between the `---` lines) and the JSON poster roster.
 
 | File | What it controls |
 |------|-----------------|
 | `content/hero.md` | Title, subtitle, venue, date, CTA buttons |
 | `content/about.md` | Workshop description (free Markdown prose) |
 | `content/schedule.md` | Morning / afternoon schedule rows |
-| `content/posters.md` | Poster dimensions, display, printing, and digital upload guidance; session times come from `schedule.md` |
+| `content/posters.md` | Poster dimensions, display, printing, and digital upload guidance |
+| `content/poster-sessions.json` | Session times, paper assignments, topics, and OpenReview links on the Posters page |
 | `content/speakers.md` | Keynote speaker cards |
 | `content/topics.md` | Research topic list |
 | `content/submit.md` | Call for papers text + evaluation criteria |

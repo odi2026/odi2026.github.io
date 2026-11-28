@@ -33,6 +33,7 @@ morning:
     type: highlight
   - time: "10:35 – 11:35"
     label: "Poster Session I"
+    url: "posters.html#poster-session-1"
     type: highlight
   - time: "11:35 – 12:35"
     label: "Lunch"
@@ -56,6 +57,7 @@ afternoon:
     type: soft
   - time: "15:15 – 16:15"
     label: "Poster Session II"
+    url: "posters.html#poster-session-2"
     type: highlight
   - time: "16:15 – 16:30"
     label: "Oral Presentation 3"
