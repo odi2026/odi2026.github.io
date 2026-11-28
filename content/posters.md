@@ -9,15 +9,11 @@ timezone: "Sydney local time · AEDT (UTC+11)"
 
 ### On-site display
 
-Use the allocated poster boards near our workshop room, **MR C3.6**. Do not attach posters to venue walls. Use the venue-approved adhesive strips provided in the workshop room, one per corner, and remove your poster after your session. Further board details will be announced.
+Use the poster boards in the foyer near our workshop room, **MR C3.6**. The venue does not assign individual board numbers. Attach your poster to a board using the venue-approved adhesive strips provided in the workshop room, one per corner. Please stay with your poster during your assigned session and remove it when the session ends. Posters must not be attached to venue walls.
 
 ### Printing and collection
 
-Bring your printed poster or use the optional [NeurIPS Sydney workshop printing service](https://www.postersessiononline.eu/pr/poster2.asp?congreso=469631373). You may use any printer.
-
-Partner-printed posters can be collected at **Exhibition Centre, Level 2, Registration Desk 3**. Saturday collection hours are **07:00–15:30**.
-
-Check the [NeurIPS printing instructions](https://neurips.cc/Conferences/2026/PosterInstructions) and the printing service for current ordering deadlines before placing an order.
+Bring your printed poster. If you ordered through the NeurIPS printing partner, collect it at **Registration Desk 4, Exhibition Centre, Level 2**. Saturday collection hours are **07:00–15:30**. [NeurIPS poster printing and collection instructions](https://neurips.cc/Conferences/2026/PosterInstructions)
 
 ### Digital poster
 

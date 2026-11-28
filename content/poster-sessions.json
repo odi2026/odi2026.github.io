@@ -1,0 +1,600 @@
+{
+  "sessions": [
+    {
+      "id": "poster-session-1",
+      "label": "Poster Session I",
+      "time": "10:35–11:35 AEDT",
+      "papers": [
+        {
+          "number": 1,
+          "title": "Analysis of Input Samples and Internal Representations in Spiking Neural Networks from the Perspective of the Frequency Domain",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=7PepDHEMQc"
+        },
+        {
+          "number": 82,
+          "title": "Scaling Context Down for On-Device Tabular Foundation Models",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=8HEQ3sN5Sx"
+        },
+        {
+          "number": 83,
+          "title": "Multi-Mixer Models: Flexible Sequence Modeling with Shared Representations",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=JvKMM3X2WJ"
+        },
+        {
+          "number": 88,
+          "title": "Revisiting the Shape Convention of Transformer Language Models",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=ufmWnfxOUE"
+        },
+        {
+          "number": 89,
+          "title": "AlterNet: Adaptive-Depth Mixture-of-Experts with Learned Halting for Elastic Inference",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=mgftm7A3Ii"
+        },
+        {
+          "number": 100,
+          "title": "The Recurrent Transformer: Greater Effective Depth and Reduced KV-Cache Footprint",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=hkglM6NMqa"
+        },
+        {
+          "number": 104,
+          "title": "Reconfigurable On-Chip AI for Particle Physics Detectors with Logic Neural Networks",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=irRbrhOgpH"
+        },
+        {
+          "number": 112,
+          "title": "Turnip: Tokenizers Are Secretly Context Compressors for Transformers",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=He8w9GBiKF"
+        },
+        {
+          "number": 113,
+          "title": "Parameter Scope Matters: MNE-L2 for Reliable Low-Latency ANN-to-SNN Conversion",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=qCG8Xjx4P7"
+        },
+        {
+          "number": 116,
+          "title": "Opt.Gear: Designing Hybrid Language Models for Device-Native Inference",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=ZlkUDPtO1w"
+        },
+        {
+          "number": 118,
+          "title": "Memory-based Self-Explainable Early Exit Networks",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=XsCpAL988F"
+        },
+        {
+          "number": 142,
+          "title": "Improving Efficient Recurrent Depth Via Next-Latent Alignment",
+          "topic": "Model Architectures and Efficient Representations",
+          "url": "https://openreview.net/forum?id=KuM2k2fB0C"
+        },
+        {
+          "number": 6,
+          "title": "Whole-Model Quantization Below 4 Bits Per Weight for On-Device Multimodal Models",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=Q6FcVpI1SO"
+        },
+        {
+          "number": 15,
+          "title": "Below One Bit: Training Route and Budget Shape Robustness Under On-Device Storage Constraints",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=uGyEuoSW6N"
+        },
+        {
+          "number": 19,
+          "title": "EfficientXpert: Efficient Domain Adaptation for Large Language Models via Propagation-Aware Pruning",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=MvxkXn7NxU"
+        },
+        {
+          "number": 24,
+          "title": "Which Tokens Can a Device Afford to Score? Vocabulary Pruning by Log-Mass Maximization",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=saxZ5CemdG"
+        },
+        {
+          "number": 29,
+          "title": "UniCache: Adaptive Task- and Type-Aware KV Cache Compression for Unified Multimodal Models",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=fvqucJnE1G"
+        },
+        {
+          "number": 30,
+          "title": "Llama-Mobile: Efficient 2.7-Bit Quantization of VLMs",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=XVKWZ1RqgH"
+        },
+        {
+          "number": 53,
+          "title": "Linear-Time Non-Local Codec Placement for Machine Learning Model Compression",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=RCtiS1lEfk"
+        },
+        {
+          "number": 57,
+          "title": "Which Transformer Blocks Should You Keep? An Exhaustive Map of Layer-Subset Selection in a Pretrained ViT",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=YOQiEN1fCo"
+        },
+        {
+          "number": 58,
+          "title": "Quantization of Large Models with Weight Outliers and Sparsity",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=2IIRCnAFch"
+        },
+        {
+          "number": 69,
+          "title": "One Loss Is Not Enough: Cross-Objective Structured Pruning for Reasoning Vision–Language–Action Models",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=NI0RSMg5MJ"
+        },
+        {
+          "number": 74,
+          "title": "Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=GxjWtL7yqQ"
+        },
+        {
+          "number": 79,
+          "title": "When Load-Balancing Goes Too Far: Expert Pruning in Over-Dispersed Mixture-of-Experts Models",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=WG8rzkNs5w"
+        },
+        {
+          "number": 85,
+          "title": "Knowledge Distillation from a Raw-Signal Foundation Model to a Feature-Based On-Device Sleep Stager",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=HCVisKoari"
+        },
+        {
+          "number": 90,
+          "title": "GPR: Grounding-Preserving Recovery for Quantized Vision-Language Models in Edge Deployments",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=qcjddsfLU3"
+        },
+        {
+          "number": 101,
+          "title": "The Prefill Ceiling: Quantizing the KV Cache Shortens Usable Context on Apple Silicon",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=kxyJaW0y3A"
+        },
+        {
+          "number": 105,
+          "title": "Quantization-Aware Distillation for 4-Bit On-Device Language Models",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=Lc5ByfbARS"
+        },
+        {
+          "number": 123,
+          "title": "A Coherent Encoder for Q2_0, and the Limits of Free Permutations",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=z0OQZ9D9IW"
+        },
+        {
+          "number": 127,
+          "title": "Teachers as Modalities: Shared–Private Factorization for Multi-Teacher Distillation",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=53anfpzbYQ"
+        },
+        {
+          "number": 131,
+          "title": "Disaggregated Quantization: Specializing LLM Prefill and Decode",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=9RJBPgmGcU"
+        },
+        {
+          "number": 132,
+          "title": "Video Token Compression via Formation and Selection Distillation in Large Vision Language Models",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=dVFY6gULYT"
+        },
+        {
+          "number": 141,
+          "title": "SLORR: Simple and Efficient In-Training Low-Rank Regularization",
+          "topic": "Quantization, Pruning and Distillation",
+          "url": "https://openreview.net/forum?id=XIeDzHyiaE"
+        },
+        {
+          "number": 48,
+          "title": "Efficient and Robust Drafting with Multi-Token Prediction",
+          "topic": "Inference Systems, Caching and Scheduling",
+          "url": "https://openreview.net/forum?id=nBWPsxIeIe"
+        },
+        {
+          "number": 59,
+          "title": "Multi-Resolution Flow Matching: Training-Free Diffusion Acceleration via Staged Sampling",
+          "topic": "Inference Systems, Caching and Scheduling",
+          "url": "https://openreview.net/forum?id=KDo9vmxv3b"
+        },
+        {
+          "number": 68,
+          "title": "PROTEUS: Agentic Microarchitecture Search for FPGA Language-Model Accelerators",
+          "topic": "Inference Systems, Caching and Scheduling",
+          "url": "https://openreview.net/forum?id=IrM10qAFAB"
+        },
+        {
+          "number": 72,
+          "title": "PHASEGATE: Phase-Aware CPU Retrieval Scheduling for On-Device LLMs on Unified Memory",
+          "topic": "Inference Systems, Caching and Scheduling",
+          "url": "https://openreview.net/forum?id=WMWuZwnJQi"
+        },
+        {
+          "number": 84,
+          "title": "MemEdge: Dual-Temperature Edge-Cloud Orchestration for On-Device Persistent Memory",
+          "topic": "Inference Systems, Caching and Scheduling",
+          "url": "https://openreview.net/forum?id=wiDI2tITG2"
+        },
+        {
+          "number": 125,
+          "title": "Certified Continuation and the Contraction Spectrum: Output-Certified Head–Block Routing for Long-Context Decoding",
+          "topic": "Inference Systems, Caching and Scheduling",
+          "url": "https://openreview.net/forum?id=qas58udFE9"
+        },
+        {
+          "number": 128,
+          "title": "Temporal Mixture-of-Experts: Serving Memory that Scales with Active Parameters",
+          "topic": "Inference Systems, Caching and Scheduling",
+          "url": "https://openreview.net/forum?id=H55eYjDYiG"
+        },
+        {
+          "number": 135,
+          "title": "LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers",
+          "topic": "Inference Systems, Caching and Scheduling",
+          "url": "https://openreview.net/forum?id=u1R10tk7hW"
+        },
+        {
+          "number": 148,
+          "title": "StallBound: The Memory-Bandwidth Limit of Chunked Prefill",
+          "topic": "Inference Systems, Caching and Scheduling",
+          "url": "https://openreview.net/forum?id=tPo1AvXUfm"
+        },
+        {
+          "number": 42,
+          "title": "Where Edge VLA Latency Actually Goes: Measured Scaling Laws and Staleness Admissibility for a 450M Vision–Language–Action Model",
+          "topic": "Deployment Benchmarks and Performance Measurements",
+          "url": "https://openreview.net/forum?id=akbJwJE2wo"
+        },
+        {
+          "number": 44,
+          "title": "Evaluating the Applicability of LLM Inference Optimizations on Apple Silicon",
+          "topic": "Deployment Benchmarks and Performance Measurements",
+          "url": "https://openreview.net/forum?id=Y6fgNlFNL6"
+        },
+        {
+          "number": 47,
+          "title": "The Price of Precision: A Calibrated Cost Model for Mixed-Precision LLM Serving",
+          "topic": "Deployment Benchmarks and Performance Measurements",
+          "url": "https://openreview.net/forum?id=4VoMlQdwvT"
+        },
+        {
+          "number": 52,
+          "title": "Intelligence per Watt: Measuring Intelligence Efficiency of Local AI",
+          "topic": "Deployment Benchmarks and Performance Measurements",
+          "url": "https://openreview.net/forum?id=wOIDFKX1vd"
+        },
+        {
+          "number": 129,
+          "title": "DualVLN on Jetson Thor: Measuring Inference Cost, Observation Freshness, and Navigation Quality",
+          "topic": "Deployment Benchmarks and Performance Measurements",
+          "url": "https://openreview.net/forum?id=Ei1Wgdo2I0"
+        },
+        {
+          "number": 138,
+          "title": "Benchmarking Human-Video-Prompted Robot Adaptation under Deployment Scene Constraints",
+          "topic": "Deployment Benchmarks and Performance Measurements",
+          "url": "https://openreview.net/forum?id=Bm5ppipQbN"
+        }
+      ]
+    },
+    {
+      "id": "poster-session-2",
+      "label": "Poster Session II",
+      "time": "15:15–16:15 AEDT",
+      "papers": [
+        {
+          "number": 11,
+          "title": "Forward-Only Test-Time Adaptation for Spiking Neural Networks",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=AifoLsFO76"
+        },
+        {
+          "number": 14,
+          "title": "Signal-Driven Fusion for Stable Federated Vision-Language Model Personalization",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=0PrDpnW20P"
+        },
+        {
+          "number": 16,
+          "title": "Agents unlock new capabilities through Switching LoRA Adapters as a Tool (SLAaaT)",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=PXO9Qvr7cw"
+        },
+        {
+          "number": 39,
+          "title": "FedSym: A Symbolic Framework for Communication-Efficient Federated Learning",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=ySMLagfDVE"
+        },
+        {
+          "number": 41,
+          "title": "When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=XFSEKRwBKO"
+        },
+        {
+          "number": 110,
+          "title": "Robust Parameter-Efficient LLM Adaptation on Analog Hardware",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=lexgaqOvuC"
+        },
+        {
+          "number": 115,
+          "title": "On-Device FoRA: Native Device Fine-Tuning with Selective Riemannian Adaptation",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=dvjBouWow5"
+        },
+        {
+          "number": 121,
+          "title": "DCM-SAM: Defect-Conditioned Mixture of LoRA Experts for NPU-Deployed AM Defect Segmentation",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=Ehh5nUkKCM"
+        },
+        {
+          "number": 136,
+          "title": "A Neighbor-based Expansion Approach to Graph Federated Recommendation",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=qxSOKF3wRg"
+        },
+        {
+          "number": 144,
+          "title": "Self-Growing On-Device AI Model Expanding Parametric Memory Without Rewriting Factual Knowledge",
+          "topic": "Adaptation, Personalization and Federated Learning",
+          "url": "https://openreview.net/forum?id=knujCoKDD3"
+        },
+        {
+          "number": 3,
+          "title": "On-Device Omni-Modal Search on Apple Silicon",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=FrCqpd5qck"
+        },
+        {
+          "number": 17,
+          "title": "Group Think: Collaborative Parallel Reasoning Model",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=TSrcywxnPM"
+        },
+        {
+          "number": 26,
+          "title": "Towards Lightweight Visual Routing for Mobile Agents via Fine-Grained Screenshot Synthesis",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=umdC2BfHOe"
+        },
+        {
+          "number": 40,
+          "title": "OpenJarvis: Personal AI, On Personal Devices",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=hUgNr4vy9w"
+        },
+        {
+          "number": 66,
+          "title": "LFM2.5 Encoders: On-Device Retrieval, Reranking, and Routing for Agentic Workflows",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=z3PExaqttL"
+        },
+        {
+          "number": 67,
+          "title": "Lightweight, Provenance-Aware Retrieval Gating for Vision–Language Inference on Resource-Constrained Devices",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=0myfekX40D"
+        },
+        {
+          "number": 86,
+          "title": "Agentic RF Intelligence: Multi-Timescale 6G Sensing and Reasoning with On-Device Foundation Models",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=szZygD4bTa"
+        },
+        {
+          "number": 93,
+          "title": "ixi-sLM: On-Device sLM for AI Call Agent Service",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=PrK01zEfOJ"
+        },
+        {
+          "number": 94,
+          "title": "On-Device Financial Claim Verification at Cloud-Level Accuracy",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=8h77fyEdCu"
+        },
+        {
+          "number": 108,
+          "title": "Selective On-Device File Routing over User Defined Taxonomies",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=6XqaiCIgft"
+        },
+        {
+          "number": 124,
+          "title": "Efficient Local Vocabulary Selection for Context-Aware Augmentative Communication",
+          "topic": "On-Device Agents, Retrieval and Reasoning",
+          "url": "https://openreview.net/forum?id=WOxRzXaGrs"
+        },
+        {
+          "number": 9,
+          "title": "Depth-Aware Hybrid On-Device/Cloud Perception for Controllable Mobile Photo Editing",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=5lm5aFB4pm"
+        },
+        {
+          "number": 10,
+          "title": "A Study of Accelerating Flow-Based VLA Inference via a Plug-and-Play Episodic Cache",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=IvRAGEgQwU"
+        },
+        {
+          "number": 21,
+          "title": "GLIMPSE: Real-Time Text Recognition and Contextual Understanding for VQA in Wearables",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=V19iypCwrR"
+        },
+        {
+          "number": 22,
+          "title": "Progressive UAV Video Token Communication for Bandwidth-Limited Wireless Transmission",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=Osw4wzeF6r"
+        },
+        {
+          "number": 27,
+          "title": "Tap2Listen: Instant Target Switching for Streaming Audio-Visual Speaker Extraction",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=RmadaYLE5i"
+        },
+        {
+          "number": 28,
+          "title": "StreamSE: Neural Audio Codec-based Streaming Speech Enhancement for On-device Inference",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=zazT7Ceq5W"
+        },
+        {
+          "number": 31,
+          "title": "Input-Adaptive Gating of a Dehazing Front-End for On-Device Perception in Smoke-Obscured Environments",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=GsLvy6gcvM"
+        },
+        {
+          "number": 36,
+          "title": "Spatial Temporal Reasoning Models for Accurate and Efficient Vision-Based Localization",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=psxhBbWDFZ"
+        },
+        {
+          "number": 50,
+          "title": "DexHoldem: Playing Texas Hold'em with Dexterous Embodied System",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=xGYUK3jl7s"
+        },
+        {
+          "number": 78,
+          "title": "Measured Structure as Self-Supervision: Phase-Equivariant Latent Dynamics for Cyclic Biosignals",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=9EAzzUWo9V"
+        },
+        {
+          "number": 99,
+          "title": "AffordVLA: Implicit Affordance Representation Alignment for Vision-Language-Action Models",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=yZxqtQuB1h"
+        },
+        {
+          "number": 107,
+          "title": "The Optimal Brain Size for a Body",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=UZULYA92uZ"
+        },
+        {
+          "number": 114,
+          "title": "History-Augmented Temporal Attention for Waypoint Handoff in NMPC Policy Distillation",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=u5TutTz3Fh"
+        },
+        {
+          "number": 130,
+          "title": "Geometry-Preserving Inference for Multi-Agent Motion Models",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=q2oAq1ap5q"
+        },
+        {
+          "number": 147,
+          "title": "FirmVLA: Sequence-SLO Serving for Heterogeneous VLA Fleets",
+          "topic": "Multimodal Perception, Embodied Intelligence and Control",
+          "url": "https://openreview.net/forum?id=lW9ZhfLCOK"
+        },
+        {
+          "number": 4,
+          "title": "Eliminating Nondeterminism in LLM Inference via Integer-Only Arithmetic",
+          "topic": "Reliability, Safety and Privacy",
+          "url": "https://openreview.net/forum?id=yCJPh9NkW1"
+        },
+        {
+          "number": 33,
+          "title": "Where Privacy Noise Belongs in On-Device AI: Rare-Signal Measurement in Conversational Advertising",
+          "topic": "Reliability, Safety and Privacy",
+          "url": "https://openreview.net/forum?id=TZEzjsl6YQ"
+        },
+        {
+          "number": 35,
+          "title": "Confidently Wrong, Silently So: Auditing Undetectable Failures of a Deployed On-Device Language Model",
+          "topic": "Reliability, Safety and Privacy",
+          "url": "https://openreview.net/forum?id=IawfA3tqNt"
+        },
+        {
+          "number": 63,
+          "title": "Right Tool, Wrong Arguments: Permission Drift in Quantized Tool-Calling LLMs",
+          "topic": "Reliability, Safety and Privacy",
+          "url": "https://openreview.net/forum?id=KSOsUTVeAe"
+        },
+        {
+          "number": 76,
+          "title": "Compression has an accent: aggregate PTQ benchmarks hide who pays for on-device speech recognition",
+          "topic": "Reliability, Safety and Privacy",
+          "url": "https://openreview.net/forum?id=ZfTgHjTHWZ"
+        },
+        {
+          "number": 126,
+          "title": "Same Text, Different Prediction: Serving-Context Nondeterminism in Text Classifiers",
+          "topic": "Reliability, Safety and Privacy",
+          "url": "https://openreview.net/forum?id=XY1Po1fvoq"
+        },
+        {
+          "number": 133,
+          "title": "Models that Miss Together: Dependence-Aware Conformal Routing for Language Models",
+          "topic": "Reliability, Safety and Privacy",
+          "url": "https://openreview.net/forum?id=wkzOiJ835S"
+        },
+        {
+          "number": 145,
+          "title": "ElasticInfer: Safe Contextual Model Routing under Dynamic Edge-Resource Constraints",
+          "topic": "Reliability, Safety and Privacy",
+          "url": "https://openreview.net/forum?id=JqMwrLoK5i"
+        },
+        {
+          "number": 13,
+          "title": "Evaluating Agent Fidelity Beyond Capability for Local Multi-Agent Decisions",
+          "topic": "Task Evaluation and Application Validation",
+          "url": "https://openreview.net/forum?id=AY0R7aimNg"
+        },
+        {
+          "number": 34,
+          "title": "Same Policy, Different Artifacts: Paired Task Audits for On-Device Neural Control",
+          "topic": "Task Evaluation and Application Validation",
+          "url": "https://openreview.net/forum?id=gvQyNdXzRc"
+        },
+        {
+          "number": 49,
+          "title": "Quantizing Pathology Foundation Models for Local Deployment: Clinical Robustness and Backend-Dependent Efficiency",
+          "topic": "Task Evaluation and Application Validation",
+          "url": "https://openreview.net/forum?id=0nLGovAsKv"
+        },
+        {
+          "number": 102,
+          "title": "Beyond the Emulator: Bridging the Sim-to-Real Gap in Mobile Agent Benchmarking",
+          "topic": "Task Evaluation and Application Validation",
+          "url": "https://openreview.net/forum?id=0rA1AvKI8I"
+        },
+        {
+          "number": 120,
+          "title": "The Gap Is the Loop: What Background Work Really Costs On-Device LLM Decode on Apple Silicon",
+          "topic": "Task Evaluation and Application Validation",
+          "url": "https://openreview.net/forum?id=W6ubMJ6Mnj"
+        }
+      ]
+    }
+  ]
+}
