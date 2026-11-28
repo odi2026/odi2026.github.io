@@ -669,18 +669,27 @@ function initPosterLookup() {
     if (!query) previousOpen = null;
     status.textContent = query ? (total ? `${total} matching ${total === 1 ? 'paper' : 'papers'}` : 'No matching papers.') : '';
   }
-  function openLinkedSession(hash) {
+  function openLinkedSession(hash, scroll = false) {
     const session = sessions.find(s => '#' + s.id === hash);
     if (session) {
       if (input.value) { input.value = ''; filterPapers(); }
       session.open = true;
+      if (scroll) session.scrollIntoView();
     }
   }
   input.addEventListener('input', filterPapers);
   document.querySelectorAll('[data-poster-session]').forEach(link => {
-    link.addEventListener('click', () => openLinkedSession(link.hash));
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (window.location.hash !== link.hash) history.pushState(null, '', link.hash);
+      openLinkedSession(link.hash, true);
+      document.querySelector(link.hash + ' summary').focus({ preventScroll: true });
+    });
   });
-  window.addEventListener('hashchange', () => openLinkedSession(window.location.hash));
+  window.addEventListener('hashchange', event => {
+    if (event.newURL === window.location.href) openLinkedSession(window.location.hash, true);
+  });
   openLinkedSession(window.location.hash);
 }
 
