@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Find your poster session and on-site display instructions for the ODI 2026 workshop at ICC Sydney.">
+<meta name="description" content="Poster sessions and on-site display instructions for the ODI 2026 workshop at ICC Sydney.">
 <title>Posters · ODI 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,15 +38,9 @@ h1 { margin-bottom: .65rem; font-size: clamp(2rem, 4vw, 2.75rem); }
 h2 { margin-bottom: .65rem; font-size: 1.45rem; }
 .lead { max-width: 700px; color: var(--muted); font-size: 17px; }
 .poster-body { padding: 2rem 1.5rem 3.5rem; }
-.poster-search { max-width: 32rem; margin-bottom: .8rem; }
-.poster-search p { color: var(--muted); font-size: 14px; }
-#poster-results:empty { display: none; }
-#poster-results { color: var(--muted); font-size: 14px; margin: .65rem 0; }
-.poster-assignments { margin-bottom: 2.5rem; }
-.poster-search label { display: block; font-weight: 600; margin-bottom: .4rem; }
-.poster-search input { width: 100%; padding: .55rem .75rem; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 5px; }
-.poster-search input:focus-visible, .poster-session summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.poster-search p { margin-top: .4rem; }
+#poster-timezone { color: var(--muted); font-size: 14px; }
+#poster-sessions { margin-bottom: 2.5rem; }
+.poster-session summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .poster-session { scroll-margin-top: calc(var(--nav-height, 52px) + 16px); border-bottom: 1px solid var(--border); }
 .poster-session summary { padding: .8rem .2rem; color: var(--accent); cursor: pointer; font-weight: 600; }
 .poster-session summary::marker { color: var(--accent); }
@@ -54,7 +48,6 @@ h2 { margin-bottom: .65rem; font-size: 1.45rem; }
 .poster-topic h3 { margin: .9rem 0 .35rem; font-size: 15px; }
 .poster-topic ul { list-style: none; padding: 0; }
 .poster-topic li { display: grid; grid-template-columns: 3.3rem 1fr; gap: .5rem; font-size: 14px; padding: .25rem 0; }
-.poster-topic li[hidden] { display: none; }
 .poster-topic a { line-height: 1.55; overflow-wrap: anywhere; text-underline-offset: 3px; }
 .poster-number { color: var(--muted); font-variant-numeric: tabular-nums; }
 .poster-details { max-width: 740px; color: var(--muted); font-size: 15px; }
@@ -100,15 +93,8 @@ footer a:hover { color: #fff; }
   </header>
   <div class="poster-body">
     <div class="inner">
-      <div class="poster-search">
-        <label for="poster-search">Find your poster session</label>
-        <input id="poster-search" type="search" placeholder="Paper number or title" aria-controls="poster-assignments" disabled>
-        <p id="poster-timezone"></p>
-      </div>
-      <div class="poster-assignments" id="poster-assignments">
-        <p id="poster-results" role="status"></p>
-        <div id="poster-sessions"></div>
-      </div>
+      <p id="poster-timezone"></p>
+      <div id="poster-sessions"></div>
       <div class="poster-details" id="poster-details"></div>
       <noscript>Please enable JavaScript to view the poster sessions and instructions.</noscript>
     </div>
@@ -149,57 +135,18 @@ function renderPosterSession(session) {
   </details>`;
 }
 
-function initPosterLookup() {
-  const input = document.getElementById('poster-search');
-  const status = document.getElementById('poster-results');
-  const sessions = Array.from(document.querySelectorAll('.poster-session'));
-  let previousOpen = null;
-  function filterPapers() {
-    const query = input.value.trim().toLowerCase();
-    const number = /^#?(\d+)$/.exec(query);
-    if (query && !previousOpen) previousOpen = sessions.map(s => s.open);
-    let total = 0;
-    sessions.forEach((session, i) => {
-      let matches = 0;
-      session.querySelectorAll('.poster-topic').forEach(topic => {
-        let visible = 0;
-        topic.querySelectorAll('li').forEach(row => {
-          const match = number ? row.dataset.paperNumber === number[1]
-            : row.querySelector('a').textContent.toLowerCase().includes(query);
-          row.hidden = !match;
-          if (match) visible++;
-        });
-        topic.hidden = !visible;
-        matches += visible;
-      });
-      session.hidden = !matches;
-      if (query) session.open = matches > 0;
-      else if (previousOpen) session.open = previousOpen[i];
-      total += matches;
-    });
-    if (!query) previousOpen = null;
-    status.textContent = query ? (total ? `${total} matching ${total === 1 ? 'paper' : 'papers'}` : 'No matching papers.') : '';
-  }
-  function openLinkedSession() {
-    const session = sessions.find(s => '#' + s.id === window.location.hash);
-    if (!session) return;
-    if (input.value) {
-      input.value = '';
-      filterPapers();
-    }
-    session.open = true;
-    session.scrollIntoView({ behavior: 'instant' });
-  }
-  input.disabled = false;
-  input.addEventListener('input', filterPapers);
-  window.addEventListener('hashchange', openLinkedSession);
-  openLinkedSession();
+function openLinkedSession() {
+  const session = document.getElementById(window.location.hash.slice(1));
+  if (!session?.matches('details.poster-session')) return;
+  session.open = true;
+  session.scrollIntoView({ behavior: 'instant' });
 }
 
 async function showSessions() {
   const { sessions } = await load('poster-sessions.json');
   document.getElementById('poster-sessions').innerHTML = sessions.map(renderPosterSession).join('');
-  initPosterLookup();
+  window.addEventListener('hashchange', openLinkedSession);
+  openLinkedSession();
 }
 
 async function showInstructions() {
@@ -214,7 +161,7 @@ async function showInstructions() {
 }
 
 showSessions().catch(() => {
-  document.getElementById('poster-results').textContent = 'The poster sessions could not be loaded. Please refresh the page.';
+  document.getElementById('poster-sessions').textContent = 'The poster sessions could not be loaded. Please refresh the page.';
 });
 document.addEventListener('DOMContentLoaded', () => {
   showInstructions().catch(() => {
