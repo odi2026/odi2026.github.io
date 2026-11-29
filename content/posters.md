@@ -9,7 +9,9 @@ timezone: "Sydney local time · AEDT (UTC+11)"
 
 ### On-site display
 
-Use the poster boards in the foyer near our workshop room, **MR C3.6**. The venue does not assign individual board numbers. Attach your poster to a board using the venue-approved adhesive strips provided in the workshop room, one per corner. Please stay with your poster during your assigned session and remove it when the session ends. Posters must not be attached to venue walls.
+Use the poster boards in the foyer near **MR C3.6**. There are no assigned board numbers. Each side of a board fits two posters, so please use only the left or right half. Pick up the venue-approved adhesive strips in the workshop room and use one per corner. Please keep posters off the walls.
+
+Please stay with your poster throughout your assigned session. When your session ends, take your poster down and either take it with you or put it in a bin.
 
 ### Printing and collection
 
