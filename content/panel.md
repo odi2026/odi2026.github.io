@@ -6,13 +6,13 @@ placeholder: "Panelists will be announced soon."
 # Use role to identify the moderator and panelists.
 # The placeholder is automatically hidden once panelists are added.
 panelists:
-  - name: "Shiwei Liu"
+  - name: "Bingcong Li"
     role: "Moderator"
-    affiliation: "ELLIS Institute Tübingen, MPI for Intelligent Systems, and Tübingen AI Center"
-    url: "https://shiweiliuiiiiiii.github.io/"
-    photo: "assets/organizers/shiwei_liu.jpeg"
+    affiliation: "ETH Zurich"
+    url: "https://bingcongli.github.io/"
+    photo: "assets/organizers/bingcong_li_360.jpg"
     bio: |
-      Shiwei Liu is a principal investigator at the ELLIS Institute Tübingen and a group leader at the Max Planck Institute for Intelligent Systems. His research focuses on efficient training and inference for foundation models.
+      Bingcong Li is a postdoctoral researcher in computer science at ETH Zurich and an organizer of the ODI workshop.
 
   - name: "Asher Labovich"
     role: "Panelist"
